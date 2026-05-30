@@ -1,0 +1,15 @@
+# OS
+.OS_Store
+Thumbs.db
+
+#Editor
+.idea/
+.vscode/
+
+#GO
+/bin/
+*.exe
+*.test
+
+#Secrets
+.env
